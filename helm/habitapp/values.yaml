@@ -2,7 +2,7 @@ replicaCount: 2
 
 image:
   repository: 566750340365.dkr.ecr.ap-south-1.amazonaws.com/habitapp
-  tag: "15-e96c9ab"
+  tag: "16-c207702"
   pullPolicy: IfNotPresent
 
 # Leave empty if EKS node group IAM role already has AmazonEC2ContainerRegistryReadOnly
