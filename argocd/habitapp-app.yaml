@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/your-username/HabitApp.git
+    repoURL: https://github.com/ArulRajJ-GIT/HabitApp
     targetRevision: main
     path: helm/habitapp
     helm:
